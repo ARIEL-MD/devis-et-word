@@ -1,0 +1,49 @@
+/* Rétablit, pour la page d'origine, les styles par défaut du navigateur que l'application remet à zéro. */
+.wrap a{color:var(--accent);text-decoration:underline}
+.wrap .devis-link{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border:1px solid var(--accent);border-radius:10px;text-decoration:none}
+.wrap .devis-link span{font-size:.85rem;color:var(--muted)}
+.ed ul{list-style:disc}.ed ol{list-style:decimal}
+.ed h1,.ed h2{font-weight:700}
+.ed a{color:#1f5fd1;text-decoration:underline}
+.find button,.sug button{font:inherit;font-weight:600;padding:7px 10px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.find input{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 10px}
+.wrap select,.wrap input[type=text]{appearance:auto}
+
+/* Refonte de l’espace Texte vers Word ou PDF */
+:root{--bg:#eef4ff;--card:#fff;--text:#10234f;--muted:#66748f;--line:#d8e3f5;--accent:#1764dc;--accent-t:#fff}
+body{background:#f4f8ff;color:#10234f}
+.wrap{max-width:1440px;padding:28px clamp(16px,3vw,42px) 44px}
+.top{align-items:center;margin-bottom:20px}
+h1.t{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-.035em;color:#102c68;margin-bottom:6px}
+.sub{font-size:1.02rem;margin:0;color:#62728f}
+.card{border:1px solid #dce6f6;border-radius:18px;box-shadow:0 8px 28px rgba(35,77,145,.07);padding:22px}
+.card.ed-card{padding:0;overflow:hidden}
+.tb{position:relative;top:auto;display:flex;gap:14px;align-items:flex-start;padding:18px 20px;background:#fff;border-bottom:1px solid #dce6f6;border-radius:18px 18px 0 0}
+.tb .g{gap:6px;padding-right:12px;margin-right:0;border-right:1px solid #d8e2f3;align-items:center;flex-wrap:wrap}
+.tb .g:last-child{border:0}
+.tb button,.tb select,.clr{height:42px;border-radius:10px;border-color:#d7e1f1;background:#fff;color:#17346f}
+.tb button{min-width:42px;padding:0 12px;box-shadow:0 1px 2px rgba(20,50,100,.04)}
+.tb button:hover{background:#edf4ff;border-color:#9dbcf0}
+.tb select{padding:7px 12px}
+.ed{min-height:560px;margin:18px 22px;padding:42px 54px;border:1px solid #d9e3f2;border-radius:5px;box-shadow:0 3px 16px rgba(30,60,110,.05);font-size:12pt;line-height:1.6;max-width:none}
+.meta{padding:12px 22px;background:#fbfcff;border-top:1px solid #e5ebf5}
+.devis-link{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 18px;border:1px solid #a9c5f2;border-radius:12px;background:#f7faff;color:#1558bd;text-decoration:none}
+.devis-link span{font-size:.86rem;color:#71809a;font-weight:500}
+.find{margin:16px 22px 0;gap:8px}
+.find input,.find button{min-height:44px;border-radius:10px}
+.find button{padding:8px 16px;border:1px solid #d8e2f1;background:#f8faff;color:#18356c;font:inherit;font-weight:600;cursor:pointer}
+.card:not(.ed-card)>label{font-size:1rem;color:#18356c;margin-bottom:12px}
+.seg span{padding:14px;border-radius:12px}
+.row{gap:16px}
+input[type=text],select{border-color:#d8e2f1;background:#fbfcff;border-radius:10px}
+button.go{max-width:440px;display:block;margin:18px auto 0;padding:16px 24px;border-radius:12px;box-shadow:0 8px 18px rgba(23,100,220,.18)}
+.foot{margin-top:20px}
+@media(min-width:1000px){.ed{min-height:620px}}
+@media(max-width:900px){.tb{flex-wrap:wrap}.tb .g{border-right:0;padding-right:0}.ed{min-height:460px;margin:12px;padding:24px}}
+@media(max-width:600px){.wrap{padding:18px 10px 30px}.tb{padding:12px;gap:8px}.tb .g{gap:4px}.tb button{min-width:36px;height:38px;padding:0 8px}.ed{min-height:420px;margin:10px;padding:18px}.meta{padding:10px 12px}.devis-link{align-items:flex-start;flex-direction:column}}
+
+/* Accès aux devis : en haut, bien visible */
+.wrap .top{flex-wrap:wrap;gap:10px}
+.wrap a.devis-top{background:#1558bd;border-color:#1558bd;color:#fff;font-size:1rem}
+.wrap a.devis-top span{color:#fff}
+@media(max-width:600px){.wrap a.devis-top{width:100%;box-sizing:border-box}}

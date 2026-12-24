@@ -1,0 +1,45 @@
+.wrap.ed-wrap{max-width:1200px}
+.ed-wrap [hidden]{display:none!important}
+.tabs{display:flex;gap:6px;overflow-x:auto}
+.tabs button{flex:1;white-space:nowrap;padding:12px;border:1px solid #d5e0f5;border-radius:10px 10px 0 0;background:#eef3fd;color:#10285c;font-weight:700}
+.tabs button[aria-pressed=true]{background:#1463d8;color:#fff}
+.ed-wrap .tb{background:#fff;border:1px solid #d5e0f5;border-radius:0 0 12px 12px;padding:10px;display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px;position:static}
+.ed-wrap .tb .g{display:flex;flex-wrap:wrap;align-items:center;gap:4px;border-right:1px solid #e1e8f5;padding-right:10px}
+.ed-wrap .tb .g::before{content:attr(data-t0);width:100%;font-size:12px;font-weight:700;color:#10285c}
+.work{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px;align-items:start}
+.work .card{margin:0}
+.ed-card::after{content:""}
+.ed-wrap #ed{border-top:18px solid transparent;background:repeating-linear-gradient(90deg,#8a99bb 0 1px,transparent 1px 37.8px) border-box top/100% 9px no-repeat,#fff;min-height:440px}
+.models{display:flex;gap:8px;padding:12px;flex-wrap:wrap}
+.models button,.imp button{padding:10px 14px;border:1px solid #c9d7f2;border-radius:8px;background:#fff;color:#10285c;font-weight:700}
+.side{background:#fff;border:1px solid #d5e0f5;border-radius:12px;overflow:hidden;padding:0 12px 12px}
+.side h2{margin:0 -12px 8px;padding:13px;background:#1463d8;color:#fff;font-size:15px}
+.side label{display:block;margin:8px 0 4px}.side select,.side input[type=text]{width:100%;box-sizing:border-box}
+.side summary{margin-top:10px;padding:10px;background:#eaf0fc;border-radius:8px;font-weight:700;color:#10285c;cursor:pointer}
+.bottom{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.imp{flex:2 1 420px;display:flex;align-items:center;gap:10px;justify-content:space-between;background:#fff;border:1px solid #d5e0f5;border-radius:12px;padding:10px;font-size:13px}
+.dl{flex:1 1 220px;padding:18px;border:0;border-radius:10px;background:#1463d8;color:#fff;font-weight:700;font-size:15px}.dl.pdf{background:#07894f}
+@media(max-width:800px){.work{grid-template-columns:1fr}.imp{flex-wrap:wrap}}
+.ed-wrap .top{margin-bottom:8px}
+.ed-wrap .tb{gap:8px 10px;padding:8px}
+.ed-wrap .tb button,.ed-wrap .tb select,.ed-wrap .tb .clr{min-height:34px;height:34px;min-width:34px;padding:0 8px;font-size:13px}
+.ed-wrap .tb .g{gap:3px;padding-right:8px;align-content:flex-start}
+.ed-wrap .tb .g::before{font-size:11px;font-weight:600;color:#5b6b91}
+.fbtn{margin:8px 12px;padding:7px 12px;border:1px solid #c9d7f2;border-radius:8px;background:#fff;color:#10285c;font-weight:600}
+.ed-wrap .bottom{position:sticky;bottom:0;z-index:5;background:#eef4ff;padding:8px 0;margin:8px 0}
+.ed-wrap .dl{padding:14px}
+@media(max-width:800px){.ed-wrap .tb{flex-wrap:nowrap;overflow-x:auto}.ed-wrap .tb .g{flex:none;flex-wrap:nowrap}.ed-wrap .tb .g::before{display:none}.dl{flex:1 1 140px;font-size:13px}.imp{display:flex;flex:1 1 100%}.imp span{display:none}}
+.ed-wrap .top h1,.ed-wrap .top p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ed-wrap .tb{border-radius:12px 12px 0 0;margin:0;border-bottom:0}
+.ed-wrap .tb .g{max-width:330px}
+.ed-wrap .tb .g.his{margin-left:auto;border:0}
+.ed-wrap .side{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end;overflow:visible;padding:10px;border-radius:0 0 12px 12px;margin-bottom:12px}
+.ed-wrap .side .f{width:150px}.ed-wrap .side label{margin:0 0 3px;font-size:11px}
+.ed-wrap .side select{height:34px;padding-top:0;padding-bottom:0;font-size:13px}
+.ed-wrap .side details{position:relative}.ed-wrap .side summary{margin:0;padding:8px 10px;font-size:13px}
+.ed-wrap .side details[open]>:not(summary){position:relative}
+.ed-wrap .side details[open]{min-width:220px}.ed-wrap .side details.plus[open]{flex:1 1 100%}
+.ed-wrap .side .plus .g,.ed-wrap .side .plus #find{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}
+.ed-wrap .side .plus button,.ed-wrap .side .plus .clr{min-height:34px;border:1px solid #c9d7f2;border-radius:8px;background:#fff;color:#10285c;padding:0 8px}
+.ed-wrap .work{grid-template-columns:1fr}
+@media(max-width:800px){.ed-wrap .side .f{width:calc(50% - 6px)}.ed-wrap .tb .g{max-width:none}}

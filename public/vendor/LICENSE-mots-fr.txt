@@ -1,0 +1,4 @@
+Liste de mots : an-array-of-french-words 2.0.0
+Auteur : Zeke Sikelianos <zeke@sikelianos.com> (http://zeke.sikelianos.com)
+Licence : MIT
+words/an-array-of-french-words
